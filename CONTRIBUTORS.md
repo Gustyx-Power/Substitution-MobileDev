@@ -14,6 +14,7 @@ Halaman ini mencatat seluruh peserta yang telah berhasil menuntaskan pembuatan a
 
 | No | Nama Lengkap | Username GitHub | Path Submodule | Status Verifikasi |
 |:--:|---|---|---|:--:|
+| 1 | Waqqir Humaid Al Qais | [@Wqworld](https://github.com/Wqworld) | [submissions/waqqir-humaid-al-qais](submissions/waqqir-humaid-al-qais) | Verified |
 
 ---
 
